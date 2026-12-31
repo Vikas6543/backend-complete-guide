@@ -11,7 +11,7 @@ Two separate things are tracked here. **Written** means the course material exis
 | [3. Express.js – Backend API Development](03-expressjs/README.md) | Written |
 | [4. MongoDB and Mongoose – Database Engineering](04-mongodb-mongoose/README.md) | Written |
 | [5. Authentication and Authorization](05-authentication-authorization/README.md) | Written |
-| [6. Backend Architecture and Design Patterns](06-backend-architecture/README.md) | Not written yet |
+| [6. Backend Architecture and Design Patterns](06-backend-architecture/README.md) | Written |
 | [7. Redis and Caching](07-redis-caching/README.md) | Not written yet |
 | [8. Real-Time Applications](08-realtime-applications/README.md) | Not written yet |
 | [9. Advanced Backend Engineering](09-advanced-backend/README.md) | Not written yet |

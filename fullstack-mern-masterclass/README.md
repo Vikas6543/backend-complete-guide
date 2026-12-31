@@ -13,7 +13,7 @@ A backend and production engineering course for a frontend developer with about 
 | 3 | [Express.js – Backend API Development](03-expressjs/README.md) | 1 | 30 | Written |
 | 4 | [MongoDB and Mongoose – Database Engineering](04-mongodb-mongoose/README.md) | 2 | 35 | Written |
 | 5 | [Authentication and Authorization](05-authentication-authorization/README.md) | 2 | 35 | Written |
-| 6 | [Backend Architecture and Design Patterns](06-backend-architecture/README.md) | 3 | 25 | Syllabus only |
+| 6 | [Backend Architecture and Design Patterns](06-backend-architecture/README.md) | 3 | 25 | Written |
 | 7 | [Redis and Caching](07-redis-caching/README.md) | 3 | 20 | Syllabus only |
 | 8 | [Real-Time Applications](08-realtime-applications/README.md) | 3 | 20 | Syllabus only |
 | 9 | [Advanced Backend Engineering](09-advanced-backend/README.md) | 3 | 35 | Syllabus only |
