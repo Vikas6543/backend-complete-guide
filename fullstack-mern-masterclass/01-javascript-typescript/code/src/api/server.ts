@@ -7,9 +7,11 @@ const MAX_BODY_BYTES = 100 * 1024;
 async function readJson(req: IncomingMessage): Promise<unknown> {
   const chunks: Buffer[] = [];
   let size = 0;
-  for await (const chunk of req as AsyncIterable<Buffer>) {
+  // By default, leaving this loop early destroys the socket, and the client would
+  // see a dropped connection instead of our error response.
+  for await (const chunk of req.iterator({ destroyOnReturn: false }) as AsyncIterable<Buffer>) {
     size += chunk.length;
-    if (size > MAX_BODY_BYTES) throw new AppError('VALIDATION', 'Request body is too large');
+    if (size > MAX_BODY_BYTES) throw new AppError('PAYLOAD_TOO_LARGE', 'Request body is too large');
     chunks.push(chunk);
   }
   try {
@@ -56,6 +58,7 @@ export function createApiServer<C extends Record<string, Endpoint>>(
     handle(req, res).catch((error: unknown) => {
       const appError = toAppError(error);
       if (appError.status >= 500) logError(appError.cause);
+      if (appError.code === 'PAYLOAD_TOO_LARGE') res.setHeader('connection', 'close');
       send(res, appError.status, {
         error: { code: appError.code, message: appError.message, details: appError.details },
       });

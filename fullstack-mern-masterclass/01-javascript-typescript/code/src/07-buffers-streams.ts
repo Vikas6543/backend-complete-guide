@@ -40,6 +40,8 @@ try {
 
   // pipeline() wires backpressure, error propagation and cleanup for you.
   const upper = new Transform({
+    // Safe only because this file is ASCII. A chunk can end in the middle of a
+    // multi-byte character, so decode other text with StringDecoder.
     transform(chunk: Buffer, _encoding, callback) {
       callback(null, chunk.toString('latin1').toUpperCase());
     },
