@@ -10,7 +10,7 @@ A backend and production engineering course for a frontend developer with about 
 | --- | --- | --- | --- | --- |
 | 1 | [Advanced JavaScript and TypeScript for Backend](01-javascript-typescript/README.md) | 1 | 25 | Written |
 | 2 | [Node.js – Complete Backend Development](02-nodejs/README.md) | 1 | 30 | Written |
-| 3 | [Express.js – Backend API Development](03-expressjs/README.md) | 1 | 30 | Syllabus only |
+| 3 | [Express.js – Backend API Development](03-expressjs/README.md) | 1 | 30 | Written |
 | 4 | [MongoDB and Mongoose – Database Engineering](04-mongodb-mongoose/README.md) | 2 | 35 | Syllabus only |
 | 5 | [Authentication and Authorization](05-authentication-authorization/README.md) | 2 | 35 | Syllabus only |
 | 6 | [Backend Architecture and Design Patterns](06-backend-architecture/README.md) | 3 | 25 | Syllabus only |

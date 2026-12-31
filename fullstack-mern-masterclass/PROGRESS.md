@@ -8,7 +8,7 @@ Two separate things are tracked here. **Written** means the course material exis
 | --- | --- |
 | [1. Advanced JavaScript and TypeScript for Backend](01-javascript-typescript/README.md) | Written |
 | [2. Node.js – Complete Backend Development](02-nodejs/README.md) | Written |
-| [3. Express.js – Backend API Development](03-expressjs/README.md) | Not written yet |
+| [3. Express.js – Backend API Development](03-expressjs/README.md) | Written |
 | [4. MongoDB and Mongoose – Database Engineering](04-mongodb-mongoose/README.md) | Not written yet |
 | [5. Authentication and Authorization](05-authentication-authorization/README.md) | Not written yet |
 | [6. Backend Architecture and Design Patterns](06-backend-architecture/README.md) | Not written yet |
