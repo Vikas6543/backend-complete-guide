@@ -5,6 +5,8 @@ import { createServer } from 'node:http';
 import type { AddressInfo } from 'node:net';
 
 if (cluster.isPrimary) {
+  // Round robin is the default except on Windows, where the OS decides.
+  cluster.schedulingPolicy = cluster.SCHED_RR;
   const workers = [cluster.fork(), cluster.fork()];
   const [address] = (await Promise.all(workers.map((w) => once(w, 'listening')))).map(([a]) => a as AddressInfo);
   const url = `http://127.0.0.1:${address?.port}`;

@@ -9,14 +9,18 @@ export interface Service {
   /** Fail readiness, finish current requests, then release resources. */
   shutdown: (timeoutMs: number) => Promise<void>;
 }
-const json = (res: ServerResponse, status: number, body: unknown) =>
-  res.writeHead(status, { 'content-type': 'application/json' }).end(JSON.stringify(body));
-
 const MAX_LIMIT = 5_000_000;
 
 export function createService(deps: { logger: Logger; pool: WorkerPool<number, number> }): Service {
   const { logger, pool } = deps;
   let stopping: Promise<void> | undefined;
+
+  const json = (res: ServerResponse, status: number, body: unknown) => {
+    // server.close() only drops connections that are idle at that moment. Without
+    // this header, a busy one would linger until its keep-alive timeout.
+    if (stopping) res.setHeader('connection', 'close');
+    res.writeHead(status, { 'content-type': 'application/json' }).end(JSON.stringify(body));
+  };
 
   const server = createServer((req, res) => {
     // Accept a caller's id only if it is harmless to log.

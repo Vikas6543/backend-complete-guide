@@ -43,6 +43,8 @@ test('shutdown lets a request in progress finish, then refuses new ones', async 
   await received;
   const stopped = shutdown(10_000);
   assert.equal((await slow).status, 200);
+  const answered = performance.now();
   await stopped;
+  assert.ok(performance.now() - answered < 1_000, 'must not wait for keep-alive to expire');
   await assert.rejects(fetch(`${base}/livez`));
 });
