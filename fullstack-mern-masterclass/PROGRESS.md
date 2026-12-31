@@ -4,28 +4,28 @@ Two separate things are tracked here. **Written** means the course material exis
 
 ## Module status
 
-| Module | Material |
-| --- | --- |
-| [1. Advanced JavaScript and TypeScript for Backend](01-javascript-typescript/README.md) | Written |
-| [2. Node.js – Complete Backend Development](02-nodejs/README.md) | Written |
-| [3. Express.js – Backend API Development](03-expressjs/README.md) | Written |
-| [4. MongoDB and Mongoose – Database Engineering](04-mongodb-mongoose/README.md) | Written |
-| [5. Authentication and Authorization](05-authentication-authorization/README.md) | Written |
-| [6. Backend Architecture and Design Patterns](06-backend-architecture/README.md) | Written |
-| [7. Redis and Caching](07-redis-caching/README.md) | Written |
-| [8. Real-Time Applications](08-realtime-applications/README.md) | Written |
-| [9. Advanced Backend Engineering](09-advanced-backend/README.md) | Not written yet |
-| [10. Testing and Code Quality](10-testing/README.md) | Not written yet |
-| [11. Security – Production Level](11-security/README.md) | Not written yet |
-| [12. Docker and Containerization](12-docker/README.md) | Not written yet |
-| [13. CI/CD and DevOps](13-devops-cicd/README.md) | Not written yet |
-| [14. AWS Cloud Computing and Production Deployment](14-cloud-computing/README.md) | Not written yet |
-| [15. System Design – Beginner to Advanced](15-system-design/README.md) | Not written yet |
-| [16. Production Monitoring and Maintenance](16-monitoring-logging/README.md) | Not written yet |
+| Module                                                                                           | Material        |
+| ------------------------------------------------------------------------------------------------ | --------------- |
+| [1. Advanced JavaScript and TypeScript for Backend](01-javascript-typescript/README.md)          | Written         |
+| [2. Node.js – Complete Backend Development](02-nodejs/README.md)                                 | Written         |
+| [3. Express.js – Backend API Development](03-expressjs/README.md)                                | Written         |
+| [4. MongoDB and Mongoose – Database Engineering](04-mongodb-mongoose/README.md)                  | Written         |
+| [5. Authentication and Authorization](05-authentication-authorization/README.md)                 | Written         |
+| [6. Backend Architecture and Design Patterns](06-backend-architecture/README.md)                 | Written         |
+| [7. Redis and Caching](07-redis-caching/README.md)                                               | Written         |
+| [8. Real-Time Applications](08-realtime-applications/README.md)                                  | Written         |
+| [9. Advanced Backend Engineering](09-advanced-backend/README.md)                                 | Not written yet |
+| [10. Testing and Code Quality](10-testing/README.md)                                             | Not written yet |
+| [11. Security – Production Level](11-security/README.md)                                         | Not written yet |
+| [12. Docker and Containerization](12-docker/README.md)                                           | Not written yet |
+| [13. CI/CD and DevOps](13-devops-cicd/README.md)                                                 | Not written yet |
+| [14. AWS Cloud Computing and Production Deployment](14-cloud-computing/README.md)                | Not written yet |
+| [15. System Design – Beginner to Advanced](15-system-design/README.md)                           | Not written yet |
+| [16. Production Monitoring and Maintenance](16-monitoring-logging/README.md)                     | Not written yet |
 | [Project 1. Authentication and User Management System](projects/authentication-system/README.md) | Not written yet |
-| [Project 2. E-commerce Backend](projects/ecommerce-backend/README.md) | Not written yet |
-| [Project 3. Real-Time Chat Application](projects/realtime-chat/README.md) | Not written yet |
-| [Project 4. Production-Level SaaS Application](projects/production-saas/README.md) | Not written yet |
+| [Project 2. E-commerce Backend](projects/ecommerce-backend/README.md)                            | Not written yet |
+| [Project 3. Real-Time Chat Application](projects/realtime-chat/README.md)                        | Not written yet |
+| [Project 4. Production-Level SaaS Application](projects/production-saas/README.md)               | Not written yet |
 
 ## Module 1: Advanced JavaScript and TypeScript for Backend
 

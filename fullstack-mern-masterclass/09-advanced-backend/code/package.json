@@ -1,0 +1,29 @@
+{
+  "name": "module-09-advanced",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "preex": "node scripts/check-node.mjs",
+    "ex": "tsx",
+    "predemo": "node scripts/check-node.mjs",
+    "demo": "tsx src/demo.ts",
+    "typecheck": "tsc --noEmit",
+    "pretest": "node scripts/check-node.mjs",
+    "test": "node --import tsx --test test/resilience.test.ts test/idempotency.test.ts test/jobs.test.ts test/payments.test.ts test/files.test.ts test/messaging.test.ts test/search.test.ts",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongodb": "^8.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.19.5",
+    "mongodb-memory-server": "^12.1.0",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2"
+  }
+}

@@ -2,14 +2,14 @@
 
 ## From this module to production
 
-| Here | In production | Module |
-| --- | --- | --- |
-| `EventBus` in memory | Outbox plus queue for events that matter | 7 |
-| `JobQueue` in memory | BullMQ or SQS | 7, 14 |
-| Payments remembered in a `Set` | Collection with a unique index | 4, 9 |
-| Webhook IDs in a `Set` | Collection with a unique index | 9 |
-| Relay called by a test | Its own process, running in a loop | 7 |
-| Our own gateway | Load balancer or managed gateway | 14 |
+| Here                           | In production                            | Module |
+| ------------------------------ | ---------------------------------------- | ------ |
+| `EventBus` in memory           | Outbox plus queue for events that matter | 7      |
+| `JobQueue` in memory           | BullMQ or SQS                            | 7, 14  |
+| Payments remembered in a `Set` | Collection with a unique index           | 4, 9   |
+| Webhook IDs in a `Set`         | Collection with a unique index           | 9      |
+| Relay called by a test         | Its own process, running in a loop       | 7      |
+| Our own gateway                | Load balancer or managed gateway         | 14     |
 
 ## Processes
 
@@ -28,13 +28,13 @@ Web and workers are scaled separately, and a heavy job cannot block a request. T
 
 ## What to watch
 
-| Signal | Means |
-| --- | --- |
-| Age of the oldest unsent outbox message | The relay is down, or the broker is |
-| Age of the oldest waiting job | Too few workers, or a slow dependency |
-| Dead-letter count above zero | Someone must look today |
-| Orders `pending` for more than 15 minutes | An event was lost, or a payment is unclear |
-| Share of `degraded: true` answers | An optional service has a problem that no error shows |
+| Signal                                    | Means                                                 |
+| ----------------------------------------- | ----------------------------------------------------- |
+| Age of the oldest unsent outbox message   | The relay is down, or the broker is                   |
+| Age of the oldest waiting job             | Too few workers, or a slow dependency                 |
+| Dead-letter count above zero              | Someone must look today                               |
+| Orders `pending` for more than 15 minutes | An event was lost, or a payment is unclear            |
+| Share of `degraded: true` answers         | An optional service has a problem that no error shows |
 
 The fourth line is the most valuable. It measures the *business result*, so it finds failures that you did not think of.
 
