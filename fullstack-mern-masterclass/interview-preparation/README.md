@@ -1,0 +1,9 @@
+# Interview preparation
+
+Each module has its own question bank. This folder will hold material that spans modules: mock interviews, system design rounds and behavioural preparation.
+
+| Module | Questions |
+| --- | --- |
+| 1. Advanced JavaScript and TypeScript for Backend | [Open](../01-javascript-typescript/interview-questions.md) |
+
+Links for later modules are added as each one is written.
