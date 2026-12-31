@@ -5,5 +5,6 @@ Each module has its own question bank. This folder will hold material that spans
 | Module | Questions |
 | --- | --- |
 | 1. Advanced JavaScript and TypeScript for Backend | [Open](../01-javascript-typescript/interview-questions.md) |
+| 2. Node.js – Complete Backend Development | [Open](../02-nodejs/interview-questions.md) |
 
 Links for later modules are added as each one is written.

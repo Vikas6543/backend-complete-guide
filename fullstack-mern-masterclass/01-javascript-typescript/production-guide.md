@@ -64,6 +64,8 @@ for (const signal of ['SIGTERM', 'SIGINT'] as const) {
 }
 ```
 
+Also answer with `Connection: close` while shutting down. Otherwise a keep-alive connection can delay `server.close()` by several seconds; Module 2 shows this in a test.
+
 Keep your hard limit shorter than the platform's grace period. Windows does not deliver `SIGTERM` the way Linux does, so test this in a container (Module 12).
 
 ## Build and run
