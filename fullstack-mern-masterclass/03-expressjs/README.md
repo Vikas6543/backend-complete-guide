@@ -66,6 +66,6 @@ Data is held in memory, so it disappears when the server restarts. That is inten
 
 ## Before Module 4
 
-You are ready when you can explain why the error handler is registered last, why offset pages can skip rows, and why the service does not know what a status code is. For Module 4 you need MongoDB: a free Atlas cluster or Docker.
+You are ready when you can explain why the error handler is registered last, why offset pages can skip rows, and why the service does not know what a status code is. Module 4 runs its own local MongoDB, so there is nothing to install.
 
 [Previous: Module 2](../02-nodejs/README.md) · [Next: Module 4](../04-mongodb-mongoose/README.md) · [Roadmap](../ROADMAP.md)

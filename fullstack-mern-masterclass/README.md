@@ -11,7 +11,7 @@ A backend and production engineering course for a frontend developer with about 
 | 1 | [Advanced JavaScript and TypeScript for Backend](01-javascript-typescript/README.md) | 1 | 25 | Written |
 | 2 | [Node.js – Complete Backend Development](02-nodejs/README.md) | 1 | 30 | Written |
 | 3 | [Express.js – Backend API Development](03-expressjs/README.md) | 1 | 30 | Written |
-| 4 | [MongoDB and Mongoose – Database Engineering](04-mongodb-mongoose/README.md) | 2 | 35 | Syllabus only |
+| 4 | [MongoDB and Mongoose – Database Engineering](04-mongodb-mongoose/README.md) | 2 | 35 | Written |
 | 5 | [Authentication and Authorization](05-authentication-authorization/README.md) | 2 | 35 | Syllabus only |
 | 6 | [Backend Architecture and Design Patterns](06-backend-architecture/README.md) | 3 | 25 | Syllabus only |
 | 7 | [Redis and Caching](07-redis-caching/README.md) | 3 | 20 | Syllabus only |
@@ -58,7 +58,7 @@ A backend and production engineering course for a frontend developer with about 
 | Tool | Needed from | Essential? |
 | --- | --- | --- |
 | Node.js 24 or later, Git, VS Code | Module 1 | Yes |
-| MongoDB (Atlas free tier or Docker) | Module 4 | Yes |
+| MongoDB (included with Module 4; Atlas or Docker optional) | Module 4 | Yes |
 | Redis | Module 7 | Yes |
 | Docker Desktop | Module 12, handy from Module 4 | Yes |
 | AWS account with a billing alarm | Module 14 | Yes |
