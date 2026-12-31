@@ -13,7 +13,7 @@ Two separate things are tracked here. **Written** means the course material exis
 | [5. Authentication and Authorization](05-authentication-authorization/README.md) | Written |
 | [6. Backend Architecture and Design Patterns](06-backend-architecture/README.md) | Written |
 | [7. Redis and Caching](07-redis-caching/README.md) | Written |
-| [8. Real-Time Applications](08-realtime-applications/README.md) | Not written yet |
+| [8. Real-Time Applications](08-realtime-applications/README.md) | Written |
 | [9. Advanced Backend Engineering](09-advanced-backend/README.md) | Not written yet |
 | [10. Testing and Code Quality](10-testing/README.md) | Not written yet |
 | [11. Security – Production Level](11-security/README.md) | Not written yet |

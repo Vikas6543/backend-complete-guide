@@ -9,5 +9,6 @@ One page per module, for quick review.
 - [Module 5: Authentication and Authorization](05-authentication-authorization.md)
 - [Module 6: Backend Architecture and Design Patterns](06-backend-architecture.md)
 - [Module 7: Redis and Caching](07-redis-caching.md)
+- [Module 8: Real-Time Applications](08-realtime-applications.md)
 
 Others are added as each module is written.
