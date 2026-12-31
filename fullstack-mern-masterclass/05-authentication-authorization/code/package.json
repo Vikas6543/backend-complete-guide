@@ -1,0 +1,52 @@
+{
+  "name": "module-05-authentication",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "preex": "node scripts/check-node.mjs",
+    "ex": "tsx",
+    "db": "node scripts/dev-db.mjs",
+    "predev": "node scripts/check-node.mjs",
+    "dev": "tsx watch --env-file=.env src/server.ts",
+    "indexes": "tsx --env-file=.env scripts/sync-indexes.ts",
+    "set-role": "tsx --env-file=.env scripts/set-role.ts",
+    "typecheck": "tsc --noEmit",
+    "pretest": "node scripts/check-node.mjs",
+    "test": "node --import tsx --test test/auth.test.ts test/mfa.test.ts test/access.test.ts test/google.test.ts test/crypto.test.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node --enable-source-maps --env-file=.env dist/server.js"
+  },
+  "devDependencies": {
+    "@types/compression": "^1.8.1",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^24.19.5",
+    "@types/supertest": "^7.2.1",
+    "@types/swagger-ui-express": "^4.1.8",
+    "mongodb-memory-server": "^12.1.0",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "@node-rs/argon2": "^2.2.2",
+    "compression": "^1.8.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jose": "^6.3.1",
+    "mongoose": "^9.14.2",
+    "multer": "^2.5.0",
+    "pino": "^10.4.0",
+    "swagger-ui-express": "^5.0.1",
+    "zod": "^4.6.7"
+  }
+}

@@ -8,5 +8,6 @@ Each module has its own question bank. This folder will hold material that spans
 | 2. Node.js – Complete Backend Development | [Open](../02-nodejs/interview-questions.md) |
 | 3. Express.js – Backend API Development | [Open](../03-expressjs/interview-questions.md) |
 | 4. MongoDB and Mongoose – Database Engineering | [Open](../04-mongodb-mongoose/interview-questions.md) |
+| 5. Authentication and Authorization | [Open](../05-authentication-authorization/interview-questions.md) |
 
 Links for later modules are added as each one is written.
