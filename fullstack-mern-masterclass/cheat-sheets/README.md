@@ -8,5 +8,6 @@ One page per module, for quick review.
 - [Module 4: MongoDB and Mongoose](04-mongodb-mongoose.md)
 - [Module 5: Authentication and Authorization](05-authentication-authorization.md)
 - [Module 6: Backend Architecture and Design Patterns](06-backend-architecture.md)
+- [Module 7: Redis and Caching](07-redis-caching.md)
 
 Others are added as each module is written.

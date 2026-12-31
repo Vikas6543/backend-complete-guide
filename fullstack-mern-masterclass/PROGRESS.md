@@ -12,7 +12,7 @@ Two separate things are tracked here. **Written** means the course material exis
 | [4. MongoDB and Mongoose – Database Engineering](04-mongodb-mongoose/README.md) | Written |
 | [5. Authentication and Authorization](05-authentication-authorization/README.md) | Written |
 | [6. Backend Architecture and Design Patterns](06-backend-architecture/README.md) | Written |
-| [7. Redis and Caching](07-redis-caching/README.md) | Not written yet |
+| [7. Redis and Caching](07-redis-caching/README.md) | Written |
 | [8. Real-Time Applications](08-realtime-applications/README.md) | Not written yet |
 | [9. Advanced Backend Engineering](09-advanced-backend/README.md) | Not written yet |
 | [10. Testing and Code Quality](10-testing/README.md) | Not written yet |
@@ -185,7 +185,7 @@ Prerequisites: Modules 3 to 5
 
 ## Module 7: Redis and Caching
 
-Prerequisites: Module 4; Redis via Docker or a hosted free tier
+Prerequisites: Modules 4 and 6; a Redis program on your computer (Memurai on Windows)
 
 - [ ] What Redis is, and its architecture
 - [ ] In-memory databases and key-value storage
