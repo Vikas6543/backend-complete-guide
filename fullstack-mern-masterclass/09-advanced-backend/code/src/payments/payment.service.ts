@@ -88,9 +88,12 @@ export class PaymentService {
   /** Step 2c. The browser was closed and the webhook was lost? Ask. */
   async reconcile(olderThanMs = 10 * 60_000): Promise<number> {
     let settled = 0;
+    // Fixed once. Inside the loop, a payment that was just checked could become due again, forever.
+    const start = Date.now();
+    const due = new Date(start - olderThanMs);
+    const notOlderThan = new Date(start - 7 * 24 * 3600_000);
     for (;;) {
-      const now = Date.now();
-      const payment = await this.#payments.findOneAndUpdate({ status: 'open', providerOrderId: { $type: 'string' }, checkedAt: { $lte: new Date(now - olderThanMs) }, createdAt: { $gte: new Date(now - 7 * 24 * 3600_000) } }, { $set: { checkedAt: new Date(now) } });
+      const payment = await this.#payments.findOneAndUpdate({ status: 'open', providerOrderId: { $type: 'string' }, checkedAt: { $lte: due }, createdAt: { $gte: notOlderThan } }, { $set: { checkedAt: new Date() } });
       if (!payment) return settled;
       const all = await this.#razorpay.paymentsOf(payment.providerOrderId!);
       for (const found of all) if (found.status === 'captured' && (await this.#settle(found)) === 'paid') settled++;

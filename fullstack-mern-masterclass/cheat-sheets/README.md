@@ -10,5 +10,6 @@ One page per module, for quick review.
 - [Module 6: Backend Architecture and Design Patterns](06-backend-architecture.md)
 - [Module 7: Redis and Caching](07-redis-caching.md)
 - [Module 8: Real-Time Applications](08-realtime-applications.md)
+- [Module 9: Advanced Backend Engineering](09-advanced-backend.md)
 
 Others are added as each module is written.

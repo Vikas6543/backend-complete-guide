@@ -42,10 +42,10 @@ test('circuit breaker: a refusal such as 404 is not a failure, and late answers 
   const breaker = new CircuitBreaker({ window: 2, threshold: 0.5, openMs: 0, isFailure: (e) => (e as Error).message === 'down' });
   for (let i = 0; i < 5; i++) await assert.rejects(breaker.run(async () => { throw new Error('404'); }));
   assert.equal(breaker.state, 'closed');
-  const slow = breaker.run(async () => { await sleep(20); throw new Error('down'); });
+  const slow = [1, 2].map(() => breaker.run(async () => { await sleep(20); throw new Error('down'); }));
   for (let i = 0; i < 2; i++) await assert.rejects(breaker.run(fail));
   await breaker.run(async () => {}); // the trial succeeds: closed
-  await assert.rejects(slow);
+  for (const call of slow) await assert.rejects(call);
   assert.equal(breaker.state, 'closed');
 });
 test('bulkhead: limits parallel work and the queue', async () => {
