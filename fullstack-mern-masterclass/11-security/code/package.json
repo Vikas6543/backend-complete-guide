@@ -1,0 +1,26 @@
+{
+  "name": "module-11-security",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "prelab": "node scripts/check-node.mjs",
+    "lab": "node src/lab/attack.ts",
+    "scan": "node scripts/scan.mjs src",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "helmet": "^9.0.0",
+    "mongodb": "^8.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.19.5",
+    "mongodb-memory-server": "^12.1.0",
+    "typescript": "^7.1.2"
+  }
+}
