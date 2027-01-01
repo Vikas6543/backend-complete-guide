@@ -1,0 +1,4 @@
+dist/
+coverage/
+.mutants/
+package-lock.json

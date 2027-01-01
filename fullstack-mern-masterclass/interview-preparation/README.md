@@ -13,5 +13,6 @@ Each module has its own question bank. This folder will hold material that spans
 | 7. Redis and Caching | [Open](../07-redis-caching/interview-questions.md) |
 | 8. Real-Time Applications | [Open](../08-realtime-applications/interview-questions.md) |
 | 9. Advanced Backend Engineering | [Open](../09-advanced-backend/interview-questions.md) |
+| 10. Testing and Code Quality | [Open](../10-testing/interview-questions.md) |
 
 Links for later modules are added as each one is written.

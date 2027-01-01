@@ -11,5 +11,6 @@ One page per module, for quick review.
 - [Module 7: Redis and Caching](07-redis-caching.md)
 - [Module 8: Real-Time Applications](08-realtime-applications.md)
 - [Module 9: Advanced Backend Engineering](09-advanced-backend.md)
+- [Module 10: Testing and Code Quality](10-testing.md)
 
 Others are added as each module is written.

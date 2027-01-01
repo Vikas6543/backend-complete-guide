@@ -17,7 +17,7 @@ A backend and production engineering course for a frontend developer with about 
 | 7 | [Redis and Caching](07-redis-caching/README.md) | 3 | 20 | Written |
 | 8 | [Real-Time Applications](08-realtime-applications/README.md) | 3 | 20 | Written |
 | 9 | [Advanced Backend Engineering](09-advanced-backend/README.md) | 3 | 35 | Written |
-| 10 | [Testing and Code Quality](10-testing/README.md) | 4 | 25 | Syllabus only |
+| 10 | [Testing and Code Quality](10-testing/README.md) | 4 | 25 | Written |
 | 11 | [Security – Production Level](11-security/README.md) | 4 | 25 | Syllabus only |
 | 12 | [Docker and Containerization](12-docker/README.md) | 4 | 20 | Syllabus only |
 | 13 | [CI/CD and DevOps](13-devops-cicd/README.md) | 5 | 25 | Syllabus only |
